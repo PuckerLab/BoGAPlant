@@ -15,28 +15,28 @@
 
 # Each line in input_path_order_mapping.tsv should have:
 # full path to target assembly <TAB> plant order
-TARGET_ASSEMBLIES="/vol/data/jakob/20261015_XXXX_data/run2_cise.paths"
+TARGET_ASSEMBLIES="/PATH/TO/TARGET/ASSEMBLY.tsv"
 
 # Log file
-RUN_LOG="/vol/data/jakob/20261015_anno/20260922_cise_run2.log"
+RUN_LOG="/PATH/TO/RUN.log"
 
 # Each line in config_order_path_mapping.tsv should contain:
 # plant order <TAB> full path to reference basename
 # Same basename is used for .gff.gz and .fna.gz
-REFERENCE_CONFIG="/vol/data/jakob/20261015_anno/20260929_ref_order_mapping.tsv"
-REFERENCE_DIR="/vol/data/jakob/20261015_anno/references"
+REFERENCE_CONFIG="/PATH/TO/REFERENCE/ORDER/MAPPING.tsv"
+REFERENCE_DIR="/PATH/TO/REFERENCES/DIRECTORY"
 
 # Path to GeMoMa.jar
-GEMOMA_JAR="/vol/data/jakob/tools/GeMoMa/GeMoMa-1.9.jar"
+GEMOMA_JAR="/PATH/TO/GeMoMa-1.9.jar"
 
 # BUSCO lineage
-BUSCO_DATA="/vol/data/jakob/tools/embryophyta_odb12.2"
+BUSCO_DATA="/PATH/TO/BUSCO/LINEAGE/embryophyta_odb12.2"
 
 # BUSCO Docker image
 BUSCO_IMAGE="ezlabgva/busco:v6.1.0_cv2"
 
 # Optimizer
-OPTIMIZER_PATH="/vol/data/jakob/tools/optimize_filter_v2.py"
+OPTIMIZER_PATH="/PATH/TO/optimize_filter.py"
 
 THREADS=28
 
