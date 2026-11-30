@@ -1,4 +1,6 @@
 # GeMoMa annotation wrapper with BUSCO-guided filter optimization
+[![DOI](https://zenodo.org/badge/github/1453101152.svg)](https://doi.org/10.5281/zenodo.24688291)
+
 
 A Bash pipeline that runs homology-based structural gene annotation with [GeMoMa](https://www.jstacs.de/index.php/GeMoMa) ([Keilwagen et al., 2016](#references); [Keilwagen et al., 2018](#references)) on many genome sequences (assemblies) in one batch. For each assembly it picks the GeMoMa Annotation Filter (GAF) thresholds automatically. A grid search (`optimize_filter.py`) finds the strictest filter that keeps the loss of complete [BUSCO](https://busco.ezlab.org)s ([Manni et al., 2021](#references); [Tegenfeldt et al., 2024](#references)) below a set limit.
 
